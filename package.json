@@ -1,0 +1,23 @@
+{
+  "name": "ai-news-scraper",
+  "version": "1.0.0",
+  "description": "Scrape and display AI industry hot news in a table format",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage",
+    "lint": "eslint src/ --ext .js"
+  },
+  "keywords": ["ai", "news", "scraper"],
+  "license": "MIT",
+  "dependencies": {
+    "cli-table3": "^0.6.3",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.0",
+    "jest": "^29.7.0"
+  }
+}
