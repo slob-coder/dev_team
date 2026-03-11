@@ -1,0 +1,4 @@
+node_modules/
+coverage/
+ai-news-*.json
+tests/tmp/
